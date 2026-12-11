@@ -38,5 +38,3 @@ def history(customer_id: int) -> list[dict]:
             (customer_id,),
         )
         return cursor.fetchall()
-
-    #asdasoidhjasdhasdoi
