@@ -12,7 +12,7 @@ photo strip → transaksi → laporan.
 
 ## b. Struktur basis data (`photobooth_db`)
 | Tabel | Isi | Relasi (foreign key) |
-|---|---|---|
+|-------|-----|----------------------|
 | users | akun admin | - |
 | customers | pelanggan | - |
 | packages | harga dan batas foto | - |
@@ -36,7 +36,7 @@ Script: `database/schema.sql` (DDL), `database/seed.sql` (DML),
 
 ## c. Fitur
 | Fitur | Tangkapan layar |
-|---|---|
+|-------|-----------------|
 | Login dengan password ter-hash (PBKDF2) | ![Login](docs/screenshots/login.png) |
 | Menu utama | ![Menu](docs/screenshots/menu.png) |
 | CRUD pelanggan, pencarian, riwayat sesi | ![Pelanggan](docs/screenshots/pelanggan.png) |
@@ -51,11 +51,11 @@ Script: `database/schema.sql` (DDL), `database/seed.sql` (DML),
 
 ## d. Pembagian tugas
 | Nama (NIM) | Branch | Bagian |
-|---|---|---|
-| Anggota 1 | fitur-database-login | database, koneksi, login, README |
-| Anggota 2 | fitur-master-data | pelanggan, paket, template, kerangka CRUD |
-| Anggota 3 | fitur-foto | webcam, photo strip, galeri |
-| Anggota 4 | fitur-transaksi | sesi, transaksi, laporan |
+|------------|--------|--------|
+| widiaadnyani | fitur-database-login | database, koneksi, login, README |
+| ziki-surya | fitur-master-data | pelanggan, paket, template, kerangka CRUD |
+| marlitaaacantik | fitur-foto | webcam, photo strip, galeri |
+| intan0828 | fitur-transaksi | sesi, transaksi, laporan |
 
 ## e. Instalasi dan menjalankan
 Kebutuhan: Windows 10/11, Python 3.10+, XAMPP, webcam.
@@ -78,7 +78,6 @@ Jika user MySQL berbeda, buat `db_config.json`:
 ```
 
 Pengaturan kamera, countdown, dan format strip ada di `config.py`.
-Path foto pada data sampel hanya contoh (filenya tidak ada).
 
 ### Struktur folder
 - `screens/` tampilan, `models/` query SQL, `services/` login, kamera, strip
