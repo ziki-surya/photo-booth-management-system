@@ -1,0 +1,5 @@
+textual
+rich
+mysql-connector-python
+opencv-python
+Pillow
