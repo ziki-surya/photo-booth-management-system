@@ -13,8 +13,8 @@ photo strip → transaksi → laporan.
 ## b. Struktur basis data (`photobooth_db`)
 | Tabel | Isi | Relasi (foreign key) |
 |-------|-----|----------------------|
-| users | akun admin | ------------- |
-| customers | pelanggan | ---------- |
+| users | akun admin | - |
+| customers | pelanggan | - |
 | packages | harga dan batas foto | - |
 | templates | desain photo strip | - |
 | sessions | sesi foto | customers, packages, templates, users |
